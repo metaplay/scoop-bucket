@@ -1,19 +1,19 @@
 {
-    "version": "1.27.0",
+    "version": "1.27.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/metaplay/cli/releases/download/1.27.0/MetaplayCLI_Windows_x86_64.zip",
+            "url": "https://github.com/metaplay/cli/releases/download/1.27.1/MetaplayCLI_Windows_x86_64.zip",
             "bin": [
                 "metaplay.exe"
             ],
-            "hash": "b6b72aac4ecc9d511a0674bd49f87c0a80998a5039218f6919543021d5f5ea46"
+            "hash": "6ff269a103ebff2194f8761f26bbfce4d16cb972d593c53e1048954d83863528"
         },
         "arm64": {
-            "url": "https://github.com/metaplay/cli/releases/download/1.27.0/MetaplayCLI_Windows_arm64.zip",
+            "url": "https://github.com/metaplay/cli/releases/download/1.27.1/MetaplayCLI_Windows_arm64.zip",
             "bin": [
                 "metaplay.exe"
             ],
-            "hash": "259f8b241f23b6063ba835a5b196ff7b721c0bd78df8153e1a89e1eb72d7c70b"
+            "hash": "921304d1224e4480e5b31d8e08d5ac8edb1070ad7c44be7b6039779bb850da33"
         }
     },
     "homepage": "https://www.metaplay.io/",
